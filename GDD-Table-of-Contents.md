@@ -53,6 +53,8 @@ Welcome to the living Game Design Document for Umbral Empires... *(rest of intro
     * [UI Library](Technical-Specifications_UI-Library)
     * [Testing](Technical-Specifications_Testing)
     * [Key Libraries/Patterns](Technical-Specifications_Key-Libraries-Patterns)
+    * [Solution Structure](Technical-Specifications_Solution-Structure) (*)
+    * [Key Libraries/Patterns](Technical-Specifications_Key-Libraries-Patterns)
 10. **[Project Milestones](Project-Milestones_Milestone-1-Foundation)**
     * [Milestone 1 (v0.1.0 - "Foundation")](Project-Milestones_Milestone-1-Foundation)
     * [Future Milestones](Project-Milestones_Future-Milestones)

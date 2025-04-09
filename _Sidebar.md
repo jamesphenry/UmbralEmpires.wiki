@@ -44,12 +44,13 @@
     * [User Interface](Player-Experience_User-Interface)
     * [Commanders (Def.)](Player-Experience_Commanders)
     * [AI Opponents](Player-Experience_AI-Opponents)
-* **9. [Tech Specs](Technical-Specifications_Language-Platform)**
-    * [Lang/Platform](Technical-Specifications_Language-Platform)
+9.  **[Technical Specifications](Technical-Specifications_Language-Platform)**
+    * [Language/Platform](Technical-Specifications_Language-Platform)
     * [Data Storage](Technical-Specifications_Data-Storage)
     * [UI Library](Technical-Specifications_UI-Library)
     * [Testing](Technical-Specifications_Testing)
-    * [Libs/Patterns](Technical-Specifications_Key-Libraries-Patterns)
+    * [Key Libraries/Patterns](Technical-Specifications_Key-Libraries-Patterns)
+    * [Solution Structure](Technical-Specifications_Solution-Structure) (*)
 * **10. [Milestones](Project-Milestones_Milestone-1-Foundation)**
     * [Milestone 1](Project-Milestones_Milestone-1-Foundation)
     * [Future Ideas](Project-Milestones_Future-Milestones)

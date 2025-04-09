@@ -1,0 +1,3 @@
+# 3.1 Setting
+
+Umbral Empires is set in a vast science fiction universe featuring multiple galaxies. Players take on the role of an emerging empire commander seeking to expand their influence among the stars. The setting allows for exploration of diverse star systems, colonization of various planetary types, large-scale fleet battles, and interaction with other AI-controlled empires within this expansive space opera backdrop.

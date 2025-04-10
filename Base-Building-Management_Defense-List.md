@@ -1,5 +1,8 @@
 # 6.4 Defense List
 
+> [!NOTE]
+> The definitions in this table represent the 'basemod' content. These values will be loaded from external data files (e.g., JSON) at runtime as part of the data-driven architecture [*](Technical-Specifications_Key-Libraries-Patterns). Mods can potentially override or add to these definitions in the future.
+
 This table lists the available base defense structures.
 
 |Name                |Credits |Weapon   |Attack|Armour|Shield|Energy|Area|Requires                             |Description                                            |
@@ -15,4 +18,4 @@ This table lists the available base defense structures.
 |Planetary Shield    |25,000  |Ion      |-     |-     |2000  |20    |-   |Ion 10 + Shielding 14                |Stronger base shield protection. (No Area)          |
 |Planetary Ring      |50,000  |Photon   |1600  |1000  |12    |24    |-   |Photon 10 + Armour 22 + Shielding 12 |Planetary defensive ring (Attack/Armour). (No Area)|
 
-*(Note: Each defense level requires 1 Population. Shield/Ring cost modifier on moons/asteroids applies).*
+*(Note: Each defense level requires 1 Population. Shield/Ring cost modifier on moons/asteroids applies - These original game notes persist but data comes from loaded files).*

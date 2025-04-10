@@ -32,7 +32,7 @@ The goal of this page is to:
 
 ### Modding Support (Type: Feature) (Complexity: High?) (Status: Raw Idea)
 
-* **Concept:** Allow users to modify or add content/features to the game.
+* **Concept:** Allow users to modify or add content/features to the game. Requires data-driven architecture implemented early [*](Project-Milestones_Milestone-1-Foundation).
 * **Scope (Examples):**
     * Adding new ships/structures/technologies via config files (JSON/XML?).
     * Scripting capabilities for new game logic/events (Lua? C# scripting?).
@@ -40,5 +40,18 @@ The goal of this page is to:
     * Replacing assets?
 * **Architecture:** Would require designing core systems with moddability in mind from early on (e.g., data-driven design, clear APIs for scripting).
 * **Priority:** Medium/Low (Consider during core architecture, implement later)
+
+### Modding Tools / Custom Editors (Type: Tooling) (Complexity: High) (Status: Related to Modding Support)
+
+* **Concept:** Develop and release official tools alongside the game to facilitate mod creation.
+* **Purpose:** Lower the barrier to entry for modders, encourage higher quality mods, reduce errors from manual file editing.
+* **Examples:**
+    * A Ship Editor (GUI for defining stats, requirements, models?).
+    * A Technology Editor (GUI for tech tree layout, costs, effects?).
+    * A Structure Editor (GUI for defining structures, costs, effects?).
+    * Potentially a UI layout editor?
+    * Tools for validating mod files.
+* **Platform:** Could these be separate applications (e.g., using WPF, WinForms, Avalonia?) or integrated into the game's debug/dev mode?
+* **Priority:** Low (Dependent on successful implementation of Modding Support itself)
 
 ### (Add New Ideas Here)

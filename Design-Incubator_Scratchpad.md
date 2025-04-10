@@ -43,7 +43,6 @@ The goal of this page is to:
 * **Architecture:** Core systems need to be designed with moddability in mind from early on (e.g., data-driven design, clear APIs for scripting) - *This is being addressed starting in M1*.
 * **Priority:** Foundational Architecture: M1 / Full Mod Support: Medium/Low (Post-M1)
 
-
 ### Modding Tools / Custom Editors (Type: Tooling) (Complexity: High) (Status: Related to Modding Support)
 
 * **Concept:** Develop and release official tools alongside the game to facilitate mod creation.
@@ -56,5 +55,14 @@ The goal of this page is to:
     * Tools for validating mod files.
 * **Platform:** Could these be separate applications (e.g., using WPF, WinForms, Avalonia?) or integrated into the game's debug/dev mode?
 * **Priority:** Low (Dependent on successful implementation of Modding Support itself)
+
+### Alternative Web UI Frontend (Type: Architecture/UI) (Complexity: High) (Status: Needs Early Design Consideration)
+
+* **Concept:** Offer a local web application as an alternative frontend to the planned Console.Gui interface [*](Technical-Specifications_UI-Library).
+* **Potential Tech:** ASP.NET Core backend serving a SPA (Blazor WASM, React, Vue?)? SignalR for real-time game state updates?
+* **Benefits:** Richer graphical possibilities, potentially better accessibility, platform independence (browser-based).
+* **Challenge:** Requires strict separation between the UI layer and the core game logic/application layer right from the beginning. The backend needs to expose a clear API for the frontend(s) to consume.
+* **Note:** Needs to be designed for from the start to avoid tightly coupling logic to a specific UI framework. The existing plan for an Application layer helps [*](Technical-Specifications_Solution-Structure).
+* **Priority:** Low (Post-Core SP Experience, but architectural considerations are relevant early)
 
 ### (Add New Ideas Here)

@@ -30,6 +30,8 @@ The goal of this page is to:
 * **Technical Challenges:** Significant networking architecture needed. Synchronization, instancing, persistence models TBD. Would likely require moving away from SQLite [*](Technical-Specifications_Data-Storage) for shared state.
 * **Priority:** Low (Post-Core SP Experience)
 
+---
+
 ### Modding Support (Type: Feature) (Complexity: High?) (Status: Foundational Architecture in M1 / Full Support Future Goal)
 
 * **Concept:** Allow users to modify or add content/features to the game.
@@ -42,6 +44,8 @@ The goal of this page is to:
     * Replacing assets?
 * **Architecture:** Core systems need to be designed with moddability in mind from early on (e.g., data-driven design, clear APIs for scripting) - *This is being addressed starting in M1*.
 * **Priority:** Foundational Architecture: M1 / Full Mod Support: Medium/Low (Post-M1)
+
+---
 
 ### Modding Tools / Custom Editors (Type: Tooling) (Complexity: High) (Status: Related to Modding Support)
 
@@ -56,6 +60,8 @@ The goal of this page is to:
 * **Platform:** Could these be separate applications (e.g., using WPF, WinForms, Avalonia?) or integrated into the game's debug/dev mode?
 * **Priority:** Low (Dependent on successful implementation of Modding Support itself)
 
+---
+
 ### Alternative Web UI Frontend (Type: Architecture/UI) (Complexity: High) (Status: Needs Early Design Consideration)
 
 * **Concept:** Offer a local web application as an alternative frontend to the planned Console.Gui interface [*](Technical-Specifications_UI-Library).
@@ -64,5 +70,7 @@ The goal of this page is to:
 * **Challenge:** Requires strict separation between the UI layer and the core game logic/application layer right from the beginning. The backend needs to expose a clear API for the frontend(s) to consume.
 * **Note:** Needs to be designed for from the start to avoid tightly coupling logic to a specific UI framework. The existing plan for an Application layer helps [*](Technical-Specifications_Solution-Structure).
 * **Priority:** Low (Post-Core SP Experience, but architectural considerations are relevant early)
+
+---
 
 ### (Add New Ideas Here)

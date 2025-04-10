@@ -6,7 +6,7 @@ We want to make contributing as easy and transparent as possible.
 
 ## How to Contribute
 
-Since the wiki is managed alongside the main codebase (likely as a Git submodule) [cite: uploaded:UmbralEmpires.wiki/Development-Documentation-Process_Repository-Structure.md], contributions should ideally follow a similar workflow to code contributions:
+Since the wiki is managed alongside the main codebase (likely as a Git submodule)[*](Development-Documentation-Process_Repository-Structure), contributions should ideally follow a similar workflow to code contributions:
 
 1.  **Fork & Clone:** (If applicable) Fork the main repository and clone your fork locally. Make sure you initialize the wiki submodule (`git submodule update --init --recursive`).
 2.  **Create a Branch:** Create a new branch for your changes (e.g., `feature/update-combat-docs` or `fix/typo-in-economy`).
@@ -15,23 +15,24 @@ Since the wiki is managed alongside the main codebase (likely as a Git submodule
 5.  **Push:** Push your branch to your fork.
 6.  **Open a Pull Request:** Open a Pull Request against the main repository's `main` or `develop` branch (as appropriate for the project's Gitflow). Describe your changes clearly in the PR description.
 
+*(If direct push access to the wiki repository is preferred for simplicity, adjust the above steps accordingly)*
 
 ## Wiki Contribution Guidelines
 
 To maintain consistency and readability, please adhere to the following guidelines when editing or adding wiki pages:
 
-* **File Naming:** Create new pages using the `Section-Name_Subsection-Name.md` convention (e.g., `Fleets-Combat_Advanced-Tactics.md`) [cite: uploaded:UmbralEmpires.wiki/Development-Documentation-Process_Wiki-Structure.md].
+* **File Naming:** Create new pages using the `Section-Name_Subsection-Name.md` convention (e.g., `Fleets-Combat_Advanced-Tactics.md`)[*](Development-Documentation-Process_Wiki-Structure).
 * **Markdown:** Use standard Markdown formatting for text, lists, tables, code blocks, etc. Keep the style consistent with existing pages.
-* **Linking:** Use relative wiki links for internal navigation: `[Link Text](Wiki_Page_Name)` (without the `.md` extension) [cite: uploaded:UmbralEmpires.wiki/Development-Documentation-Process_Wiki-Structure.md]. Ensure links point to the correct page names.
-* **Sidebar Updates:** If you add a new page that should be accessible from the main navigation, **please remember to update the `_Sidebar.md` file** to include a link to your new page in the appropriate section [cite: uploaded:UmbralEmpires.wiki/Development-Documentation-Process_Wiki-Structure.md].
+* **Linking:** Use relative wiki links for internal navigation: `[Link Text](Wiki_Page_Name)` (without the `.md` extension)[*](Development-Documentation-Process_Wiki-Structure). Ensure links point to the correct page names.
+* **Sidebar Updates:** If you add a new page that should be accessible from the main navigation, **please remember to update the `_Sidebar.md` file** to include a link to your new page in the appropriate section[*](Development-Documentation-Process_Wiki-Structure).
 * **Table of Contents:** If your new page represents a major section, consider adding it to the `GDD-Table-of-Contents.md` as well.
-* **Keep it Focused:** Each page should ideally cover a specific topic or sub-topic within the GDD structure [cite: uploaded:UmbralEmpires.wiki/Development-Documentation-Process_Wiki-Structure.md].
-* **Mark Incomplete Sections:** If a section needs more detail or is a placeholder, feel free to mark it clearly (e.g., using `(*)` or adding a `TODO:` comment) as seen in some existing documents [cite: uploaded:UmbralEmpires.wiki/GDD-Table-of-Contents.md, uploaded:UmbralEmpires.wiki/Base-Building-Management_Structures-Overview.md].
+* **Keep it Focused:** Each page should ideally cover a specific topic or sub-topic within the GDD structure[*](Development-Documentation-Process_Wiki-Structure).
+* **Mark Incomplete Sections:** If a section needs more detail or is a placeholder, feel free to mark it clearly (e.g., using `(*)` or adding a `TODO:` comment) as seen in some existing documents[*](GDD-Table-of-Contents)[*](Base-Building-Management_Structures-Overview).
 * **Tone:** Maintain a clear, informative, and objective tone suitable for design documentation.
 
 ## Licensing
 
-By contributing, you agree that your contributions will be licensed under the project's **MIT License**, consistent with the rest of the project's code and documentation [cite: uploaded:UmbralEmpires.wiki/Development-Documentation-Process_Licensing.md].
+By contributing, you agree that your contributions will be licensed under the project's **MIT License**, consistent with the rest of the project's code and documentation[*](Development-Documentation-Process_Licensing).
 
 ---
 

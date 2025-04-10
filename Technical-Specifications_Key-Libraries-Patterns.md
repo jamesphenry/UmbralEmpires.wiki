@@ -4,9 +4,7 @@ Adherence to good software design principles is preferred.
 
 * **Coding Principles:**
     * **SOLID:** Adherence to the SOLID principles (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion) is strongly encouraged to create maintainable, scalable, and understandable code.
-* **Code Style:**
-    * Top-level statements.
-    * File-scoped namespaces (`namespace MyNamespace;`).
+* **Code Style:** See [*](Technical-Specifications_Code-Style)
 * **Design Patterns:** Utilize relevant design patterns where appropriate:
     * Repository Pattern (for data access abstraction [*](Technical-Specifications_Solution-Structure)).
     * Service Layer / Application Services (to orchestrate use cases [*](Technical-Specifications_Solution-Structure)).

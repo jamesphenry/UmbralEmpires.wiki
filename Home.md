@@ -12,4 +12,6 @@ This wiki serves as the central hub for documentation, design decisions, and pro
 
 *This wiki is actively under development alongside the game.*
 ---
-[Current State](state)
+[Current State](state) | [Design Incubator](Design-Incubator_Scratchpad)
+
+---

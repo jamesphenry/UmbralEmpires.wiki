@@ -1,5 +1,8 @@
 # 5.2 Technology List
 
+> [!NOTE]
+> The definitions in this table represent the 'basemod' content. These values will be loaded from external data files (e.g., JSON) at runtime as part of the data-driven architecture [*](Technical-Specifications_Key-Libraries-Patterns). Mods can potentially override or add to these definitions in the future.
+
 This table lists the technologies available for research, their costs, prerequisites, and effects.
 
 |Name                     |Credits  |Labs Level|Requires                    |Description                                                                     |
@@ -22,4 +25,4 @@ This table lists the technologies available for research, their costs, prerequis
 |Tachyon Communications   |32,768   |24        |Energy 24 + Computer 24     |*(Original: Allows 1 research link.)* For SP: Effect TBD - maybe faster communication, intel, or removed entirely? |
 |Anti-Gravity             |100,000  |26        |Energy 26 + Computer 26     |Decreases orbital structures construction time by 5% and increases Death Star speed by 5%. |
 
-*(Embedded the table and added notes clarifying potential SP adaptations for Computer/Tachyon tech effects).*
+*(Embedded the table and added notes clarifying potential SP adaptations for Computer/Tachyon tech effects - These notes may need refinement based on final data-driven implementation).*

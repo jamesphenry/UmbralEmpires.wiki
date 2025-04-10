@@ -59,5 +59,5 @@
     * [Wiki Structure](Development-Documentation-Process_Wiki-Structure)
     * [Licensing](Development-Documentation-Process_Licensing)
 * ---
-* **[Changelog](Changelog)**
+* **[Design Incubator](Design-Incubator_Scratchpad)**
 * **[Contributing](Contributing)**

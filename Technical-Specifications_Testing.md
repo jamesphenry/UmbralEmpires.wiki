@@ -1,5 +1,6 @@
 # 9.4 Testing Strategy
 
+* **Methodology:** **Test-Driven Development (TDD)** is the prioritized approach for implementing new features and logic. Unit tests (using xUnit) should generally be written *before* the corresponding implementation code.
 * **Primary Framework:** xUnit
-* **Focus:** Unit testing for core game logic, calculations, state management, and data access components. Test applications are not desired unless specifically requested.
-* **Test Projects:** Separate test project(s) within the solution structure.
+* **Focus:** Unit testing for core game logic, calculations, state management, data access components, and application services. Test applications are not desired unless specifically requested.
+* **Test Projects:** Separate test project(s) within the solution structure [*](Technical-Specifications_Solution-Structure).

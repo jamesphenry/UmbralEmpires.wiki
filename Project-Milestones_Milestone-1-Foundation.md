@@ -23,6 +23,9 @@
     - [ ] **Basic UI (Console.Gui):** Display active construction queue(s).
     - [ ] **Basic UI (Console.Gui):** Show basic feedback/event messages.
 
+<details>
+<summary>Click to view Milestone 1 Exclusions</summary>
+
 * **Exclusions:**
     * No research completion (can build labs, but research doesn't progress).
     * No ship building (can build Shipyards, but unit production disabled).
@@ -32,3 +35,5 @@
     * No colonization.
     * No trade.
     * No commanders.
+
+</details>

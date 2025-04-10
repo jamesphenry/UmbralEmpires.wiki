@@ -1,5 +1,8 @@
 # 6.2 Structure List
 
+> [!NOTE]
+> The definitions in this table represent the 'basemod' content. These values will be loaded from external data files (e.g., JSON) at runtime as part of the data-driven architecture [*](Technical-Specifications_Key-Libraries-Patterns). Mods can potentially override or add to these definitions in the future.
+
 This table details the available structures, their costs, requirements, and effects on base statistics.
 
 |Name                   |Credits |Energy |Economy|Population |Area|Advanced|Requires                     |Description                                            |
@@ -25,7 +28,4 @@ This table details the available structures, their costs, requirements, and effe
 |Multi-Level Platforms  |10,000  |-      |-      |-          |10  |x       |Armour 22                    |Increases bases area by 10. (No Pop)                   |
 |Orbital Base           |2,000   |-      |-      |10         |-   |x       |Computer 20                  |Increase population capacity by 10. (No Area)         |
 |Jump Gate              |5,000   |-      |-      |-          |1   |-       |Warp Drive 12 + Energy 20    |Increases fleet speed by 70%, allows inter-galaxy travel. (No Pop)|
-|Biosphere Modification |20,000  |-      |-      |-          |-   |x       |Computer 24 + Energy 24      |Increases astro fertility by 1. (No Area/Pop)          |
-|Capital                |15,000  |-      |10     |1          |1   |-       |Tachyon Communications 1     |Increases economy by 10 (+1 others). -15% income when occupied.|
-
-*(Note: AI Players limited to Lvl 5 Advanced Structures? Biosphere Mod cost modifier applies).*
+|Biosphere Modification |20,000  |-      |-      |-          |-   |x       |Computer 24 + Energy 24

@@ -51,6 +51,7 @@
     * [Testing](Technical-Specifications_Testing)
     * [Libs/Patterns](Technical-Specifications_Key-Libraries-Patterns)
     * [Solution Structure](Technical-Specifications_Solution-Structure)
+    * [Code Style](Technical-Specifications_Code-Style)
 * **10. [Milestones](Project-Milestones_Milestone-1-Foundation)**
     * [Milestone 1](Project-Milestones_Milestone-1-Foundation)
     * [Future Ideas](Project-Milestones_Future-Milestones)

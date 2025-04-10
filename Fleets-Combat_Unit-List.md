@@ -1,5 +1,8 @@
 # 7.2 Unit List
 
+> [!NOTE]
+> The definitions in this table represent the 'basemod' content. These values will be loaded from external data files (e.g., JSON) at runtime as part of the data-driven architecture [*](Technical-Specifications_Key-Libraries-Patterns). Mods can potentially override or add to these definitions in the future.
+
 This table details the available ship units, their stats, costs, and requirements.
 
 |Name           |Credits |Drive  |Weapon   |Attack|Armour|Shield|Hangar|Speed|Shipyard|Requires                                            |Description                                    |
@@ -25,4 +28,4 @@ This table details the available ship units, their stats, costs, and requirement
 |Leviathan      |200,000 |Warp   |Photon   |10,000|6,600 |40    |4,000 |2    |24 (5)  |Photon 12 + Warp Drive 18 + Armour 24 + Shielding 16|Huge combat unit, +5% fleet power/armour.      |
 |Death Star     |500,000 |Warp   |Disruptor|26,500|14,000|60    |10,000|2    |26 (7)  |Disruptor 10 + Warp Drive 20 + Armour 26 + Shielding 18|Biggest unit, +10% fleet power/armour. No JG/WH.|
 
-*(Note: Shipyard format `X (Y)` means Shipyard Level X and Orbital Shipyard Level Y. Corrected HBomber req assumption, noted Recycler SY level needed.)*
+*(Note: Shipyard format `X (Y)` means Shipyard Level X and Orbital Shipyard Level Y. Corrected HBomber req assumption, noted Recycler SY level needed - These original game notes persist but data comes from loaded files).*

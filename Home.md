@@ -12,4 +12,5 @@ This wiki serves as the central hub for documentation, design decisions, and pro
 ---
 
 *This wiki is actively under development alongside the game.*
-[Current State](state.md)
+---
+[Current State](state)

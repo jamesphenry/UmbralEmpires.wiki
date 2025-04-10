@@ -5,9 +5,13 @@ Adherence to good software design principles is preferred.
 * **Code Style:**
     * Top-level statements.
     * File-scoped namespaces (`namespace MyNamespace;`).
-* **Design Patterns:** Utilize relevant design patterns where appropriate (e.g., Repository, Service Layer, State).
-* **Separation of Concerns (SoC):** Structure the application logically (e.g., UI, Core Logic, Data Access).
-* **Fluent API:** Use where it enhances readability/usability (e.g., EF Core configuration).
+* **Design Patterns:** Utilize relevant design patterns where appropriate:
+    * Repository Pattern (for data access abstraction [*](Technical-Specifications_Solution-Structure)).
+    * Service Layer / Application Services (to orchestrate use cases [*](Technical-Specifications_Solution-Structure)).
+    * State Pattern (potentially for managing game states, entity states).
+    * **Data-Driven Design** (e.g., Loading core game definitions like units, structures, techs from external files instead of hardcoding, enabling the "basemod" concept and future moddability).
+* **Separation of Concerns (SoC):** Structure the application logically (e.g., UI, Core Logic, Data Access, Data Definitions [*](Technical-Specifications_Solution-Structure)).
+* **Fluent API:** Use where it enhances readability/usability (e.g., EF Core configuration [*](Technical-Specifications_Data-Storage)).
 * **Dependency Injection (DI):** Utilize .NET's built-in DI container.
-* **Project Structure:** Maintain a well-structured solution.
+* **Project Structure:** Maintain a well-structured solution [*](Technical-Specifications_Solution-Structure).
 * **Package Management:** Use `dotnet add package` for adding dependencies.

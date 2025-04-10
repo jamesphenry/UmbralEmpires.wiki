@@ -2,6 +2,8 @@
 
 Adherence to good software design principles is preferred.
 
+* **Coding Principles:**
+    * **SOLID:** Adherence to the SOLID principles (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion) is strongly encouraged to create maintainable, scalable, and understandable code.
 * **Code Style:**
     * Top-level statements.
     * File-scoped namespaces (`namespace MyNamespace;`).
@@ -9,7 +11,7 @@ Adherence to good software design principles is preferred.
     * Repository Pattern (for data access abstraction [*](Technical-Specifications_Solution-Structure)).
     * Service Layer / Application Services (to orchestrate use cases [*](Technical-Specifications_Solution-Structure)).
     * State Pattern (potentially for managing game states, entity states).
-    * **Data-Driven Design** (e.g., Loading core game definitions like units, structures, techs from external files instead of hardcoding, enabling the "basemod" concept and future moddability).
+    * Data-Driven Design (e.g., Loading core game definitions like units, structures, techs from external files instead of hardcoding, enabling the "basemod" concept and future moddability).
 * **Separation of Concerns (SoC):** Structure the application logically (e.g., UI, Core Logic, Data Access, Data Definitions [*](Technical-Specifications_Solution-Structure)).
 * **Fluent API:** Use where it enhances readability/usability (e.g., EF Core configuration [*](Technical-Specifications_Data-Storage)).
 * **Dependency Injection (DI):** Utilize .NET's built-in DI container.

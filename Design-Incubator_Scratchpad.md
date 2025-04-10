@@ -30,16 +30,19 @@ The goal of this page is to:
 * **Technical Challenges:** Significant networking architecture needed. Synchronization, instancing, persistence models TBD. Would likely require moving away from SQLite [*](Technical-Specifications_Data-Storage) for shared state.
 * **Priority:** Low (Post-Core SP Experience)
 
-### Modding Support (Type: Feature) (Complexity: High?) (Status: Raw Idea)
+### Modding Support (Type: Feature) (Complexity: High?) (Status: Foundational Architecture in M1 / Full Support Future Goal)
 
-* **Concept:** Allow users to modify or add content/features to the game. Requires data-driven architecture implemented early [*](Project-Milestones_Milestone-1-Foundation).
-* **Scope (Examples):**
+* **Concept:** Allow users to modify or add content/features to the game.
+* **Milestone 1 Scope:** The core data-driven architecture (loading definitions from external files, the "basemod" concept) is included in Milestone 1 [*](Project-Milestones_Milestone-1-Foundation) specifically to enable this long-term goal.
+* **Future Scope (Examples):**
+    * Actual loading of user-provided mod files/overrides.
     * Adding new ships/structures/technologies via config files (JSON/XML?).
     * Scripting capabilities for new game logic/events (Lua? C# scripting?).
     * Allowing custom UI themes/layouts?
     * Replacing assets?
-* **Architecture:** Would require designing core systems with moddability in mind from early on (e.g., data-driven design, clear APIs for scripting).
-* **Priority:** Medium/Low (Consider during core architecture, implement later)
+* **Architecture:** Core systems need to be designed with moddability in mind from early on (e.g., data-driven design, clear APIs for scripting) - *This is being addressed starting in M1*.
+* **Priority:** Foundational Architecture: M1 / Full Mod Support: Medium/Low (Post-M1)
+
 
 ### Modding Tools / Custom Editors (Type: Tooling) (Complexity: High) (Status: Related to Modding Support)
 

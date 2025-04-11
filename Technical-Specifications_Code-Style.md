@@ -6,7 +6,7 @@ This document outlines the preferred coding style and conventions for the Umbral
 
 * **Clarity & Simplicity:** Write code that is easy to understand. Favor clear and straightforward logic over overly complex or "clever" solutions.
 * **Consistency:** Adhere to the established styles and patterns within the codebase.
-* **Formatting:** Use an `.editorconfig` file (to be added to the repository root) to define and enforce basic formatting rules (indentation, spacing, etc.). Rider and other .NET IDEs will automatically use this file.
+* **Formatting:** Recommend using an `.editorconfig` file (to be added to the repository root) to define and enforce basic formatting rules (indentation, spacing, etc.). Rider and other .NET IDEs will automatically use this file.
 
 ## C# Language & Formatting Conventions
 
@@ -21,14 +21,14 @@ This document outlines the preferred coding style and conventions for the Umbral
     * Prefer descriptive names. Avoid excessive abbreviations.
     * Interfaces should typically start with `I` (e.g., `IRepository<T>`).
 * **`var` Usage:**
-    * Use `var` when the assigned type is obvious from the right-hand side of the expression (e.g., `var player = new Player();`).
+    * Use `var` when the assigned type is obvious from the right-hand side of the assignment (e.g., `var player = new Player();`).
     * Use the explicit type name when the type is not immediately apparent or when it improves clarity.
 * **Async/Await:**
     * Suffix asynchronous methods with `Async` (e.g., `LoadPlayerDataAsync`).
     * Use `await` to consume asynchronous operations rather than blocking (e.g., avoid `.Result` or `.Wait()`).
     * Consider using `ConfigureAwait(false)` in library code (Core, Application, Data layers) unless context synchronization is specifically needed.
 * **Bracing:**
-    * Use Allman style braces (opening brace on a new line) for readability in type and method definitions. *(Self-correction: User preference might lean towards K&R, but Allman is common in C#. We can adjust this if needed).*
+    * Use Allman style braces (opening brace on a new line) for readability in type and method definitions.
     ```csharp
     public class MyClass
     {
@@ -48,6 +48,8 @@ This document outlines the preferred coding style and conventions for the Umbral
     * Keep `using` directives at the top of the file, outside the namespace declaration.
     * Remove unused `using` directives.
     * Consider enabling implicit usings for SDK-default namespaces in `.csproj` files (`<ImplicitUsings>enable</ImplicitUsings>`).
+* **JSON Literals in Tests:**
+    * When defining JSON strings within tests (e.g., using raw string literals `"""..."""`), do not include C# style comments (`//`) *inside* the literal, as this will create invalid JSON that fails parsing. Keep embedded JSON strictly standards-compliant.
 
 ---
 *This document can be expanded as more specific style decisions are made.*

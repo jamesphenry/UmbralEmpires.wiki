@@ -1,5 +1,4 @@
 * **[Home](Home)**
-* **[GDD Table of Contents](GDD-Table-of-Contents)**
 * ---
 * **1. [Introduction](Introduction_Project-Vision)**
     * [Project Vision](Introduction_Project-Vision)

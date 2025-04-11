@@ -50,6 +50,97 @@ CLASS DefinitionRegistry:
 END CLASS
 ```
 
+#Example `BaseGame.json` Format
+
+This shows the expected structure of the single JSON file, with top-level keys for each definition category.
+
+```json
+{
+  "Structures": [
+    {
+      "Id": "UrbanStructures",
+      "Name": "Urban Structures",
+      "BaseCreditsCost": 1,
+      "EnergyRequirementPerLevel": 0,
+      "PopulationRequirementPerLevel": 0, // Special case: adds capacity based on Fertility
+      "AreaRequirementPerLevel": 1,
+      "RequiresTechnology": null // No tech requirement
+      // Add other fields like EconomyBonus, ProductionBonus, etc.
+    },
+    {
+      "Id": "ResearchLabs",
+      "Name": "Research Labs",
+      "BaseCreditsCost": 2,
+      "EnergyRequirementPerLevel": 0, // Assuming no base energy cost from list
+      "PopulationRequirementPerLevel": 1,
+      "AreaRequirementPerLevel": 1,
+      "RequiresTechnology": null,
+      "ResearchBonusPerLevel": 8 // Example custom field for effect
+    }
+    // ... more structure definitions
+  ],
+  "Technologies": [
+    {
+      "Id": "Energy",
+      "Name": "Energy",
+      "CreditsCost": 2, // Assuming this is the total cost, not base for scaling? TBD
+      "RequiredLabsLevel": 1,
+      "RequiresPrerequisites": [], // No prerequisites
+      "Description": "Increases all bases energy output by 5%." // Effect needs parsing/handling
+    },
+    {
+      "Id": "Laser",
+      "Name": "Laser",
+      "CreditsCost": 4,
+      "RequiredLabsLevel": 2,
+      "RequiresPrerequisites": [
+        { "TechId": "Energy", "Level": 2 } // Example of prerequisite structure
+      ],
+      "Description": "Increases laser weapons power by 5%."
+    }
+    // ... more tech definitions
+  ],
+  "Units": [
+    {
+      "Id": "Fighters",
+      "Name": "Fighters",
+      "CreditsCost": 5,
+      "DriveType": "Interceptor", // Enum or String?
+      "WeaponType": "Laser", // Enum or String?
+      "Attack": 2,
+      "Armour": 2,
+      "Shield": 0,
+      "Hangar": 0,
+      "Speed": 1,
+      "RequiredShipyardLevel": 1,
+      "RequiresTechnology": [
+         { "TechId": "Laser", "Level": 1 }
+      ]
+    }
+    // ... more unit definitions
+  ],
+  "Defenses": [
+    {
+       "Id": "Barracks",
+       "Name": "Barracks",
+       "BaseCreditsCost": 5, // Assuming defense cost scales like structures
+       "WeaponType": "Laser",
+       "Attack": 4,
+       "Armour": 4,
+       "Shield": 0,
+       "EnergyRequirementPerLevel": 0,
+       "PopulationRequirementPerLevel": 1,
+       "AreaRequirementPerLevel": 1, // Defenses usually take area, unlike list note? Needs check.
+       "RequiresTechnology": [
+           { "TechId": "Laser", "Level": 1 }
+       ]
+    }
+    // ... more defense definitions
+  ]
+  // ... Potentially other sections ...
+}
+```
+
 # Pseudocode Logic
 
 ```csharp

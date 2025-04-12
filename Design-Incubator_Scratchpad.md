@@ -73,4 +73,14 @@ The goal of this page is to:
 
 ---
 
+### Local Web App with Markdown UI (Type: Architecture/UI) (Complexity: Medium/High) (Status: Raw Idea)
+
+* **Concept:** Explore building a local web application frontend where the primary UI rendering is driven by dynamically generated Markdown, potentially interpreted by a simple web framework or even a custom renderer.
+* **Potential Tech:** Minimal backend (ASP.NET Core Minimal API?), lightweight frontend, a Markdown parsing/rendering library (like Markdig in C#), maybe HTMX or similar for interactions without heavy JS.
+* **Benefits:** Potentially very lightweight, leverages existing Markdown knowledge, could be simpler than complex GUI/SPA frameworks for certain displays.
+* **Challenges:** Interactivity might be limited or require clever workarounds. Not suitable for highly graphical elements (like a galaxy map). Performance implications of rendering complex state as Markdown frequently? Ensuring good UX within Markdown's constraints.
+* **Priority:** Low (Alternative UI exploration post-core)
+
+---
+
 ### (Add New Ideas Here)
